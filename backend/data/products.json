@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Wireless Headphones", "price": 79.99 },
+  { "id": 2, "name": "Bluetooth Speaker", "price": 49.99 },
+  { "id": 3, "name": "Smart Watch", "price": 149.99 },
+  { "id": 4, "name": "Gaming Mouse", "price": 39.99 },
+  { "id": 5, "name": "Mechanical Keyboard", "price": 89.99 },
+  {"id": 6, "name": "Denim jacket", "price": 891.99 },
+  {"id": 7, "name": "Lenovo Laptop", "price": 890000.99 },
+  {"id": 8, "name": "Smartphone", "price": 67000 },
+  {"id": 9, "name": "iphone", "price": 189000.88 },
+  {"id": 10, "name": "Earbuds", "price": 4590 }
+]
